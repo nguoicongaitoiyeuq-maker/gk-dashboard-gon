@@ -428,7 +428,7 @@ def render_dashboard(data_records, source_name: str, logo_data_uri: str = '', la
 </head>
 <body>
   <div class="dashboard-viewport"><div class="app">
-    <header class="hero"><div class="hero-top"><div><a id="officialBackHomeButton" class="back-home-link no-print" href="index.html">← Back to menu</a><div class="hero-kicker">Gemba Kaizen Dashboard</div><h1>GK Performance Overview</h1><div class="dashboard-owner-line">Dashboard owner <span>Nguyen Viet Bao</span></div>__LATEST_UPDATE_LINE__</div>__HERO_LOGO__</div>__HERO_WATERMARK__</header>
+    <header class="hero"><div class="hero-top"><div><a id="officialBackHomeButton" class="back-home-link no-print" href="index.html">← Back to menu</a><div class="hero-kicker">Gemba Kaizen Dashboard</div><h1>GK Performance Overview</h1><div class="dashboard-owner-line">Dashboard owner <span>Gon Le Thanh Dat</span></div>__LATEST_UPDATE_LINE__</div>__HERO_LOGO__</div>__HERO_WATERMARK__</header>
     <main class="page"><div id="reportForPdf">
       <section class="filter-panel">
         <div class="filter-head"><div class="filter-title">Dashboard Filters</div><div class="filter-actions no-print"><button class="btn btn-ghost" id="resetFilters">Reset filters</button><details class="export-menu" id="exportMenu"><summary class="btn btn-ghost">Export dashboard</summary><div class="export-menu-panel"><button class="tiny-btn export-option" id="exportPdfOption" type="button">Export as PDF</button><button class="tiny-btn export-option" id="exportPngOption" type="button">Export as PNG</button></div></details><button class="btn btn-primary" id="exportCsv">Export filtered CSV</button></div></div>
